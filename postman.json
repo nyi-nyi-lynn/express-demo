@@ -1,0 +1,145 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "expres demo",
+    "version": "1.0.0",
+    "description": ""
+  },
+  "servers": [
+    {
+      "url": "localhost:3000"
+    }
+  ],
+  "paths": {
+    "/users": {
+      "post": {
+        "summary": "Add new User",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "age": {
+                    "type": "integer"
+                  },
+                  "salary": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "name": "April May",
+                "age": 30,
+                "salary": 300000
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "summary": "Get all User",
+        "responses": {}
+      },
+      "patch": {
+        "summary": "Update Salary",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "salary": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "name": "Mg Mg",
+                "salary": 500000
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/Aung Aung": {
+      "delete": {
+        "summary": "Delete User",
+        "responses": {}
+      }
+    },
+    "/users/names": {
+      "get": {
+        "summary": "Name and Salary",
+        "responses": {}
+      }
+    },
+    "/products": {
+      "get": {
+        "summary": "Get all Product",
+        "responses": {}
+      },
+      "post": {
+        "summary": "Add new Product",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "price": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "name": "coffee cup",
+                "price": 2000
+              }
+            }
+          }
+        }
+      }
+    },
+    "/products/Bike": {
+      "patch": {
+        "summary": "Update Product Price",
+        "responses": {},
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "price": {
+                    "type": "integer"
+                  }
+                }
+              },
+              "example": {
+                "price": 100000
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Product",
+        "responses": {}
+      }
+    }
+  }
+}
